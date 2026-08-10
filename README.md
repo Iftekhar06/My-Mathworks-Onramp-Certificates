@@ -3,9 +3,9 @@ Certificates and details of my Mathworks Onramp Courses.
 
 Here you can find the certificates and detailed information of my Mathworks Onramp courses. 
 
-## 🔗 Courses Details & Certification Links 
+# 🔗 Courses Details & Certification Links 
 
-## 1. MATLAB Onramp 
+# 1. MATLAB Onramp 
 
 * **Course Description:** Here I have learned the basics of MATLAB covering the following topics:
   1. MATLAB Commands 
@@ -32,7 +32,7 @@ Here you can find the certificates and detailed information of my Mathworks Onra
 
 
 
-## 2. MATLAB Coder Onramp
+# 2. MATLAB Coder Onramp
 * **Course Description:** Here I have learned the basics of C and C++ code generation from MATLAB functions. I have also learned the code generation workflow, including how to fix common compatibility issues and how to use MEX functions to call C code from MATLAB covering the following topics:
   
   * Generating C Code from Functions
