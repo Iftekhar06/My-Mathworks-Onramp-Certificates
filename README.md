@@ -3,7 +3,7 @@ Certificates and details of my Mathworks Onramp Courses.
 
 Here you can find the certificates and detailed information of my Mathworks Onramp courses. 
 
-## 🔗 Course Certificate Links 
+## 🔗 Courses Details & Certification Links 
 
 ### 1. MATLAB Onramp 
 
